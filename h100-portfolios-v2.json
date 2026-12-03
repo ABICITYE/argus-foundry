@@ -1,0 +1,15 @@
+{
+  "cluster": "devnet",
+  "market": "Dktx9sQiypVBjz2w2cbomvGsCHTjiSw48TQj8mEA4RoD",
+  "portfolios": {
+    "long": {
+      "owner": "8zGFqgZLN48XHHmF2dTDHxFTmbuMQrLj2woXnp7d3eUw",
+      "portfolio": "GarFtJtva1vh17a6pJjJhY3U1FzVuzEeuMuYJEZ5QyPo"
+    },
+    "short": {
+      "owner": "CjiVk8ECV8vgq7qXRB36BHMdkpZsqCMTYgYn9N2AjB2x",
+      "portfolio": "8PZjqQfLDZPAUwcECzXkjb5todVMaGikEwDmbspRXPo9"
+    }
+  },
+  "signature": "5yq41KtPqxTY7Mcf2VqMLzDsYCSHqSnziTgnSGcguZrb1xLysNHB2r23zEo9MUwtoPJ3oTw9fayW7UxzevRYFG1C"
+}

@@ -1,0 +1,25 @@
+{
+  "cluster": "devnet",
+  "market": "Dktx9sQiypVBjz2w2cbomvGsCHTjiSw48TQj8mEA4RoD",
+  "transactionSignature": "4RiLSsnwk93zWaXNnwKJBu34rwu2yyRiJ4DiFG78MZ91wB6STJFYEdArTAcSt8rC6HqUQ49hupAxzTZKqQJtuYTY",
+  "matchedPriceE6": "3090000",
+  "matchedSizeQ": "200000",
+  "portfolios": {
+    "long": {
+      "portfolio": "GarFtJtva1vh17a6pJjJhY3U1FzVuzEeuMuYJEZ5QyPo",
+      "id": "1",
+      "epochBefore": "0",
+      "epochAfter": "2",
+      "finalPositionQ": "0",
+      "finalCapitalRaw": "1000000"
+    },
+    "short": {
+      "portfolio": "8PZjqQfLDZPAUwcECzXkjb5todVMaGikEwDmbspRXPo9",
+      "id": "2",
+      "epochBefore": "0",
+      "epochAfter": "2",
+      "finalPositionQ": "0",
+      "finalCapitalRaw": "1000000"
+    }
+  }
+}
