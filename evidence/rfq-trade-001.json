@@ -1,0 +1,34 @@
+{
+  "cluster": "devnet",
+  "market": "6dW6m8KvUfZ3GpkUdddKFrbXCKVfLMEYyn1g9cevrJQV",
+  "programId": "2nomyceMkpk3J734BMnNkPEEhrexfxfbGfzwJTEohQ7T",
+  "signature": "2AAo9D8JtDFJaprbGuyWzUfvrMC5VLHCgPSKGUDUr17Mo5dJtf6g7omjX3nvdqasvbJMtmmXH174UbLVkA8wSU4Z",
+  "transactionSlot": 529040686,
+  "blockTime": 1796304902,
+  "execution": "RFQ + PermissionlessCrank + TradeNoCpi",
+  "priceE6": "3260000",
+  "matchedSizeQ": "200000",
+  "confirmedCurrentState": {
+    "long": {
+      "owner": "Ehr6duRKj2XdqGzCpHjBNmme4hHTd44gNHvVG8EEJkR3",
+      "portfolio": "8mpHo1bGxRPC62zLBxND7DNDZokJaHAYPrJqXz3mWEg9",
+      "portfolioId": "1",
+      "side": "LONG",
+      "sizeQ": "200000",
+      "positionEpoch": "3",
+      "capitalRaw": "900000",
+      "pnlRaw": "0"
+    },
+    "short": {
+      "owner": "U2dCK1PwgU7v5BT84tnH414M9EHVtaXS2xpxSTf5eSa",
+      "portfolio": "7yg2RBcsJrvQwjcJRtmNDUJpD4zYrpcfS3NSckCNMMHo",
+      "portfolioId": "2",
+      "side": "SHORT",
+      "sizeQ": "200000",
+      "positionEpoch": "3",
+      "capitalRaw": "1000000",
+      "pnlRaw": "0"
+    }
+  },
+  "note": "Current state snapshot, not a historical account proof"
+}
