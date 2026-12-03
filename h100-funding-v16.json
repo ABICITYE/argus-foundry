@@ -1,0 +1,9 @@
+{
+  "cluster": "devnet",
+  "mint": "GJWxqFLM6SRNQJV7UDHUcXsjHLXrwCZCahcwkk1hj8zg",
+  "accounts": {
+    "long": "HTyf8CZq8khXThjMTLjhzrLSZRcwudxtMdnUNstRTp8T",
+    "short": "91KnmH6z1ysdnThTZnfDGCssnAY6bujaN2168Sj522e4"
+  },
+  "signature": "25S5Zip5Aanb5y6DL9uSkBg9oTx1G3CUHtDdsqjfRfLkkqhfjvq9nu9SPzXPzf5JR6ixFaP3Bya9trN3xRxM6T7X"
+}

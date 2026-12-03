@@ -8,3 +8,14 @@ venv/
 .pytest_cache/
 .coverage
 .DS_Store
+.h100-v16-local/
+relayer/node_modules/
+scripts/node_modules/
+*.pyc
+.h100-v16-local/
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+*.log

@@ -112,6 +112,9 @@ def validate(payload, now=None):
         prices.append(provider_price)
 
     prices.sort()
+    spread_scaled = round(
+        (prices[-1] - prices[0]) * PRICE_SCALE
+    )
     midpoint = len(prices) // 2
 
     median = (
@@ -128,6 +131,7 @@ def validate(payload, now=None):
         "gpu_id": "h100-sxm-80gb",
         "price_usd": price,
         "price_scaled": round(price * PRICE_SCALE),
+        "spread_scaled": spread_scaled,
         "scale": PRICE_SCALE,
         "clouds": clouds,
         "source_updated_at": updated.isoformat(),

@@ -1,0 +1,32 @@
+{
+  "cluster": "devnet",
+  "market": "6dW6m8KvUfZ3GpkUdddKFrbXCKVfLMEYyn1g9cevrJQV",
+  "signature": "4khJMPtrWGHw2BrwMDcpPnWdPvxVeg4rGbUd5SVAWrJmvhFezgFiKnLaYLr2BW3sA1cumfLmMdMaB73tPeRrp5kC",
+  "amountPerTrader": "1000000",
+  "vaultBefore": "0",
+  "vaultAfter": "2000000",
+  "before": {
+    "long": {
+      "id": "1",
+      "sequence": "0"
+    },
+    "short": {
+      "id": "2",
+      "sequence": "0"
+    }
+  },
+  "after": {
+    "long": {
+      "id": "1",
+      "sequence": "1",
+      "control": "0",
+      "remainingTokenBalance": "0"
+    },
+    "short": {
+      "id": "2",
+      "sequence": "1",
+      "control": "0",
+      "remainingTokenBalance": "0"
+    }
+  }
+}

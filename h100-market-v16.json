@@ -1,0 +1,10 @@
+{
+  "cluster": "devnet",
+  "programId": "2nomyceMkpk3J734BMnNkPEEhrexfxfbGfzwJTEohQ7T",
+  "market": "6dW6m8KvUfZ3GpkUdddKFrbXCKVfLMEYyn1g9cevrJQV",
+  "collateralMint": "GJWxqFLM6SRNQJV7UDHUcXsjHLXrwCZCahcwkk1hj8zg",
+  "vaultAuthority": "DStXFKxspoBaZ3zgi8ZrTTqXBucpJCoSEJ7QuwkjWKRo",
+  "vault": "3seWoWkdgoEcYiXMvVBvgDokMaQSQQoMug3S9Tidf5vo",
+  "initialPriceE6": 3430000,
+  "initializationSignature": "2pPEhRacYhQzbBg2TdLPk5k3xNrmQsTBxDwMzr2Q225FPLrdyEqnAm9RJX2zbP2v4FhnY13CXVTeoMjGEvB8ihek"
+}
